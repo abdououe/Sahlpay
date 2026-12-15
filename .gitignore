@@ -1,0 +1,11 @@
+data/history/transactions_history.jsonl
+.env
+.venv/
+*.pdf
+*.tex
+docker-compose.yml.bak
+__pycache__/
+.ipynb_checkpoints/
+spark-warehouse/
+metastore_db/
+derby.log
